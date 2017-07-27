@@ -33,7 +33,7 @@
       * [smadacinit](smadacinit)
       * [smadachandshake](smadachandshake)
     * Instrument Drivers
-      * [smc Drivers](Drivers for Instrument Channels)
+      *[Drivers for Instrument Channels](smc Drivers)
   * Advanced Topics
     * [Writing Drivers](Writing Drivers)
       * [Example of a Driver](Example of a Driver)
