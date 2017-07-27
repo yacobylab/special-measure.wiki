@@ -2,7 +2,7 @@
 
 For many interface types (serial, GPIB, VXI-11), MATLAB requires that you explicitly open a connection to the instrument before communications with it.  **smopen** begins communications with such instruments.  _inst_ can be:
 
-  * Empty, in which case all instruments in {{{ smdata.inst }} will be opened.
+  * Empty, in which case all instruments in `smdata.inst` will be opened.
   * A vector of numbers, in which case instruments with those numbers will be opened.  See _[smprintinst](smprintinst)_.
   * A string, in which case the instrument with that name is opened.
 
