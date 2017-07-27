@@ -10,6 +10,7 @@
   * Function Reference
     * [smrun](smrun)
     * Instrument Control
+      * [Function Listing](controlFunctions)
       * [smclose](smclose)
       * [smopen](smopen)
       * [smprintinst](smprintinst)
