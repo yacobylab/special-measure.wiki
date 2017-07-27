@@ -1,4 +1,4 @@
-**smopen**(_`[`inst`]`_)
+**smopen**(_`[inst]`_)
 
 For many interface types (serial, GPIB, VXI-11), MATLAB requires that you explicitly open a connection to the instrument before communications with it.  **smopen** begins communications with such instruments.  _inst_ can be:
 
