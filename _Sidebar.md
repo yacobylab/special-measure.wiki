@@ -2,7 +2,7 @@
     * [Special Measure](Home)
     * [Installation](Installation)
     * [Function Overview](Overview)
-    * [Error-Messages](Error Messages)
+    * [Error Messages](Error-Messages)
     * [ICO](ICO)
   * Structure Reference
     * [Scans](Scans)
