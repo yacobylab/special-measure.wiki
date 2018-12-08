@@ -11,7 +11,7 @@ To set up a MATLAB session for running SM, proceed as follows:
   * Make sure the sm and subfolders are in your path.
   * Make smdata accessible from the workspace by typing `global smdata;` This is necessary only once per Matlab session, or after a `clear global` command.
   * Load a rack from a MATLAB (.mat) file. If this is the first time, you will need to create objects for instrument communications. See [Rack Setup](#rack) below. 
-  * Open instruments with smopen. (Assuming they follow the standard convention discussed in section "Writing instrument drivers".)
+  * Open instruments with smopen. (Assuming they follow the standard convention discussed in section [Writing Drivers](Writing-Drivers).
 
 <a name="Rack"></a>
 # Rack Setup #
