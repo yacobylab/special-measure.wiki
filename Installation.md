@@ -2,12 +2,12 @@
 The easiest way to install Special Measure is to go to [homepage](https://github.com/yacobylab/special-measure) and click "Clone or Download," choosing "Download As Zip." Then, unzip the folder to the location you want to run it from. 
 Next, add to your search path in Matlab, going to "Set Path" on the Home screen in Matlab, and clicking "Add with Subfolders" and selecting the special-measure folders. Then type 'rehash path' in the Matlab command line so that it will recognize the new folders. 
 
-If you are a bit more adept with Git, you can also 
+If you are a bit more adept with Git, you can use it, and clone the repository on the command line or GUI once you've installed git. The path is https://github.com/yacobylab/special-measure.git
 
 # Startup #
 
 To set up a MATLAB session for running SM, proceed as follows:
-  * You need an instrument control toolbox. (i.e., [Keysight](https://www.keysight.com/main/software.jspx?cc=US&lc=eng&ckey=2175637&nid=-11143.0.00&id=2175637), or [National Instruments]). These links will also install a GUI for locating instruments, which can be helpful when you are setting up your rack. 
+  * You need an instrument control toolbox. (i.e., [Keysight](https://www.keysight.com/main/software.jspx?cc=US&lc=eng&ckey=2175637&nid=-11143.0.00&id=2175637), or [National Instruments](http://www.ni.com/download/ni-visa-18.0/7597/en/)). These links will also install a GUI for locating instruments, which can be helpful when you are setting up your rack. 
   * Make sure the sm and subfolders are in your path.
   * Make smdata accessible from the workspace by typing `global smdata;` This is necessary only once per Matlab session, or after a `clear global` command.
   * Load a rack from a MATLAB (.mat) file. If this is the first time, you will need to create objects for instrument communications. See [Rack Setup](#rack) below. 
