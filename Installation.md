@@ -14,6 +14,8 @@ To set up a MATLAB session for running SM, proceed as follows:
   * Open instruments with smopen. (Assuming they follow the standard convention discussed in section "Writing instrument drivers".)
 
 <a name="Rack"></a>
+# Rack Setup #
+
 We are still working on simplifying setting up the rack. At this point, it is simplest to start with an already existing rack. When you are starting on a new computer though, you will need to create a set of instrument objects. You need to know what type of connection you have: usually either GPIB, Serial (USB/RS232), or TCPIP (Ethernet). In some other cases, we connect using C libraries, which tends to be very specific to the instrument and won't be discussed further here. Each of these has a number attached to it: the GPIB port number, the serial COM number, the TCPIP IP address. The easiest way to make the objects is to call `smobj`, so read the help file to see how it works. If you save this rack, loading it on the same machine on the future, the instruments should keep working without having to remake the objects. 
 
 <br>
